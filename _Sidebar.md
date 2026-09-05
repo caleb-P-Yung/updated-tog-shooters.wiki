@@ -1,1 +1,1 @@
-[Controls](url)
+[Controls](https://github.com/caleb-P-Yung/updated-tog-shooters/wiki/Controls)
